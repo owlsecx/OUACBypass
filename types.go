@@ -3,7 +3,7 @@ package main
 
 const APPNAME = "OUACBypass"
 const TAGLINE = "UAC Bypass Technique Catalog"
-const VERSION = "1.0.0"
+const VERSION = "1.0.1"
 const CATEGORY = "OAttack"
 
 const BANNER = `
