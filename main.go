@@ -65,6 +65,9 @@ func main() {
 		return
 	case *flDemo:
 		res := domainDemoResult()
+		if t := strings.TrimSpace(*flTarget); t != "" {
+			res.Target = t
+		}
 		finalize(&res)
 		lastResult = &res
 		if !*flQuiet {
@@ -82,6 +85,9 @@ func main() {
 		if err != nil {
 			errMsg("analysis failed: " + err.Error())
 			os.Exit(1)
+		}
+		if t := strings.TrimSpace(*flTarget); t != "" {
+			res.Target = t
 		}
 		finalize(&res)
 		lastResult = &res
