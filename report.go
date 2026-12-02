@@ -110,7 +110,8 @@ func emitExport(r *AnalysisResult) {
 		return
 	}
 	if *flOutput == "" {
-		if format != "txt" {
+		// Pretty render covers the default txt view; still emit txt when quiet.
+		if format != "txt" || *flQuiet {
 			fmt.Println(data)
 		}
 		return

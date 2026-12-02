@@ -73,7 +73,7 @@ func main() {
 		if !*flQuiet {
 			renderResult(&res)
 		}
-		if *flOutput != "" || *flFormat != "txt" {
+		if *flOutput != "" || *flFormat != "txt" || *flQuiet {
 			emitExport(&res)
 		}
 		return
